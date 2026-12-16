@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-190019-925C-EveryFixedWindowHasInfinitelyManyDivisorCountBarriers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fc8712c729eea8f48b09ad55cf75a297f3f748272b43f14ca1ee0653cc9dea0e",
+      "source": {
+        "revision": "a518ec3bb8c3a1643980bff2de41ee98a6128589",
+        "path": "README.md",
+        "sha256": "518d099071e2a319d5ee3a5b4d2001735099469c3be6a2ec7fe0b4bd5b1c254f",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 1, printed p. 72 (PDF p. 2), the unnumbered fixed-window display after equation (4) and before the note about Schinzel’s hypothesis H.",
+        "prior_credit": "Paul Erdős proposed the fixed-window statement and pointed out its conditional derivation from Schinzel’s hypothesis H."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $m$, let $d(m)$ be the number of its positive divisors.\n\nErdős conjectured that for every positive integer $k$, there are infinitely many positive integers $n$ such that every positive integer $m$ with $n-k<m<n$ satisfies\n$$\nm+d(m)\\le n+2.\n$$",
+          "title": "Infinitely many divisor-count barriers in each fixed window (Erdős Problem 647)",
+          "value": "The statement fixes the window width and requires the same bound throughout that window at arbitrarily large endpoints."
+        },
+        "zh": {
+          "statement": "对每个正整数 $m$，记 $d(m)$ 为它的正约数个数。\n\n埃尔德什猜想，对每个正整数 $k$，都有无穷多个正整数 $n$，使每个满足 $n-k<m<n$ 的正整数 $m$ 都有\n$$\nm+d(m)\\le n+2.\n$$",
+          "title": "每个固定窗口内的无穷多个约数计数屏障（埃尔德什第 647 题）",
+          "value": "固定窗口宽度后，题面要求在任意大的端点处对窗口内所有正整数成立同一上界。"
+        }
+      }
+    }
+  }
 }
